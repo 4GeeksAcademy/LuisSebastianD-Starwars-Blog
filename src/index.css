@@ -1,0 +1,30 @@
+body {
+    background-color: #4A4A4A;
+}
+
+h2 {
+    font-family: "Audiowide", sans-serif;
+    color: white;
+}
+
+footer {
+    background-color: white;
+}
+
+.properties-list {
+    list-style-type: none;
+    color: white;
+    font-family: "Blinker", sans-serif;
+    font-size: 20px;
+}
+
+.image {
+    height: 430px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.trash-icon-style {
+    background: none;
+    border: none;
+}
